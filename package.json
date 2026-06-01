@@ -13,6 +13,9 @@
   },
   "scripts": {
     "quartz": "./quartz/bootstrap-cli.mjs",
+    "rewrite-wikilinks": "node ./scripts/rewrite-wikilinks.mjs",
+    "build:family": "npm run rewrite-wikilinks && npx quartz build",
+    "serve:family": "npm run rewrite-wikilinks && npx quartz build --serve",
     "docs": "npx quartz build --serve -d docs",
     "check": "tsc --noEmit && npx prettier . --check",
     "format": "npx prettier . --write",

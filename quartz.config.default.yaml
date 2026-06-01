@@ -1,13 +1,13 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: The Collins Family Tree
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: quartz.jzhao.xyz
+  baseUrl: nednarb80.github.io/family-tree-site
   ignorePatterns:
     - private
     - templates
@@ -21,24 +21,24 @@ configuration:
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#fffdf8"
+        lightgray: "#eadfce"
+        gray: "#bda98d"
+        darkgray: "#5f5547"
+        dark: "#2e2a24"
+        secondary: "#7a4f2b"
+        tertiary: "#6f7f5a"
+        highlight: rgba(122, 79, 43, 0.14)
         textHighlight: "#fff23688"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#181511"
+        lightgray: "#3a3027"
+        gray: "#766756"
+        darkgray: "#d7c9b6"
+        dark: "#f5ecdd"
+        secondary: "#d39b62"
+        tertiary: "#a9b582"
+        highlight: rgba(211, 155, 98, 0.16)
         textHighlight: "#b3aa0288"
 plugins:
   - source: github:quartz-community/created-modified-date
@@ -76,7 +76,7 @@ plugins:
   - source: github:quartz-community/crawl-links
     enabled: true
     options:
-      markdownLinkResolution: shortest
+      markdownLinkResolution: absolute
     order: 60
   - source: github:quartz-community/description
     enabled: true
@@ -196,8 +196,7 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        GitHub: https://github.com/nednarb80/Family-Tree
   - source: github:quartz-community/recent-notes
     enabled: false
   - source: github:quartz-community/spacer
